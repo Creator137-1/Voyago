@@ -2,6 +2,9 @@
     flex-grow: 0;
 }
 
+.nav-item a:hover {
+    color: #092b50;
+}
 .sub-footer {
     display: flex;
     background-image: linear-gradient(to right, white, rgba(255, 255, 255, 0)), url(images/subfooter.jpeg);
@@ -338,12 +341,13 @@ a {
 
 
 .Alli {
-    margin-top: -50px;
+    margin-top: -40px;
 }
 
 .Alli .container {
     background-color: #f8f7f7;
-    width: 90%;
+    width: 95%;
+    max-width: 1020px;
     margin: auto;
     transform: translateY(-2rem);
     display: flex;
@@ -542,21 +546,8 @@ hr {
 }
 
 
-@media (max-width: 412px) {
-        .sub-footer .udp {
-        display: block;
-         }
-
-    .sub-footer .udp {
-        width: 100%;
-        margin-bottom: 15px;
-    }
-    
-
-
-}
-
 strong p {
     padding: 10px;
     margin-bottom: 0;
 }
+
