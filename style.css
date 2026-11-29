@@ -542,3 +542,21 @@ hr {
 }
 
 
+@media (max-width: 412px) {
+        .sub-footer .udp {
+        display: block;
+         }
+
+    .sub-footer .udp {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    
+
+
+}
+
+strong p {
+    padding: 10px;
+    margin-bottom: 0;
+}
